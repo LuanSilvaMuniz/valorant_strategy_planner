@@ -1,0 +1,178 @@
+package com.valorantplanner.model;
+
+public enum Skills {
+
+    // ASTRA
+    GRAVITY_WELL,
+    NOVA_PULSE,
+    NEBULA,
+    ASTRAL_FORM,
+
+    // BREACH
+    AFTERSHOCK,
+    FLASHPOINT,
+    FAULT_LINE,
+    ROLLING_THUNDER,
+
+    // BRIMSTONE
+    INCENDIARY,
+    SKY_SMOKE,
+    STIM_BEACON,
+    ORBITAL_STRIKE,
+
+    // CHAMBER
+    RENDEZVOUS,
+    TRADEMARK,
+    HEADHUNTER,
+    TOUR_DE_FORCE,
+
+    // CLOVE
+    PICK_ME_UP,
+    MEDDLE,
+    RUSE,
+    NOT_DEAD_YET,
+
+    // CYPHER
+    TRAPWIRE,
+    CYBER_CAGE,
+    SPYCAM,
+    NEURAL_THEFT,
+
+    // DEADLOCK
+    GRAVNET,
+    SONIC_SENSOR,
+    BARRIER_MESH,
+    ANNIHILATION,
+
+    // FADE
+    PROWLER,
+    SEIZE,
+    HAUNT,
+    NIGHTFALL,
+
+    // GEKKO
+    WINGMAN,
+    DIZZY,
+    MOSH_PIT,
+    THRASH,
+
+    // HARBOR
+    HIGH_TIDE,
+    COVE,
+    CASCADE,
+    RECKONING,
+
+    // ISO
+    CONTINGENCY,
+    UNDERCUT,
+    DOUBLE_TAP,
+    KILL_CONTRACT,
+
+    // JETT
+    CLOUDBURST,
+    UPDRAFT,
+    TAILWIND,
+    BLADE_STORM,
+
+    // KAY_O
+    FRAG_MENT,
+    FLASH_DRIVE,
+    ZERO_POINT,
+    NULL_CMD,
+
+    // KILLJOY
+    NANOSWARM,
+    ALARMBOT,
+    TURRET,
+    LOCKDOWN,
+
+    // MIKS
+    M_UPRISING,
+    M_PULSE,
+    M_SMOKE,
+    M_CRESCENDO,
+
+    // NEON
+    FAST_LANE,
+    RELAY_BOLT,
+    HIGH_GEAR,
+    OVERDRIVE,
+
+    // OMEN
+    SHROUDED_STEP,
+    PARANOIA,
+    DARK_COVER,
+    FROM_THE_SHADOWS,
+
+    // PHOENIX
+    BLAZE,
+    CURVEBALL,
+    HOT_HANDS,
+    RUN_IT_BACK,
+
+    // RAZE
+    BOOM_BOT,
+    BLAST_PACK,
+    PAINT_SHELLS,
+    SHOWSTOPPER,
+
+    // REYNA
+    LEER,
+    DEVOUR,
+    DISMISS,
+    EMPRESS,
+
+    // SAGE
+    BARRIER_ORB,
+    SLOW_ORB,
+    HEALING_ORB,
+    RESURRECTION,
+
+    // SKYE
+    REGROWTH,
+    TRAILBLAZER,
+    GUIDING_LIGHT,
+    SEEKERS,
+
+    // SOVA
+    OWL_DRONE,
+    SHOCK_BOLT,
+    RECON_BOLT,
+    HUNTERS_FURY,
+
+    // TEJO
+    SPECIAL_DELIVERY,
+    STEALTH_DRONE,
+    GUIDED_SALVO,
+    ARMAGEDDON,
+
+    // VETO
+    CHOKE_HOLD,
+    CROSSCUT,
+    INTERCEPTOR,
+    EVOLUTION,
+
+    // VIPER
+    SNAKE_BITE,
+    POISON_CLOUD,
+    TOXIC_SCREEN,
+    VIPERS_PIT,
+
+    // VYSE
+    ARC_ROSE,
+    SHEAR,
+    RAZORVINE,
+    STEEL_GARDEN,
+
+    // WAYLAY
+    SATCHEL,
+    LIGHT_SPEED,
+    RECKONING_WAYLAY,
+    CONVERGENT_PATHS,
+
+    // YORU
+    FAKEOUT,
+    GATECRASH,
+    BLINDSIDE,
+    DIMENSIONAL_DRIFT
+}
