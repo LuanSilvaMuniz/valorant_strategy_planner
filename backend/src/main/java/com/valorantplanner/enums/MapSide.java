@@ -1,4 +1,4 @@
-package com.valorantplanner.model;
+package com.valorantplanner.enums;
 
 public enum MapSide {
     ATTACK,
