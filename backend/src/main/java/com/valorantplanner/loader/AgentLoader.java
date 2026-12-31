@@ -1,5 +1,6 @@
 package com.valorantplanner.loader;
 import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.JsonNode;
 import com.valorantplanner.model.*;
 import java.util.List;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -12,8 +13,8 @@ public class AgentLoader {
         ObjectMapper mapper = new ObjectMapper(); //create the mapper
         InputStream input = AgentLoader.class.getResourceAsStream("/data/agents.json");
 
-        List<Agent> agents = mapper.readValue(input, new TypeReference<List<Agent>>() {});
+        JsonNode root = mapper.readTree(input);
 
-        return agents;
+        return mapper.convertValue(root.path("agents"), new TypeReference<List<Agent>>() {});
     }
 }

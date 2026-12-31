@@ -1,122 +1,34 @@
-[
-  {
-    "name": "Astra",
-    "role": "Controller"
-  },
-  {
-    "name": "Breach",
-    "role": "Initiator"
-  },
-  {
-    "name": "Brimstone",
-    "role": "Controller"
-  },
-  {
-    "name": "Chamber",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Clove",
-    "role": "Controller"
-  },
-  {
-    "name": "Cypher",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Deadlock",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Fade",
-    "role": "Initiator"
-  },
-  {
-    "name": "Gekko",
-    "role": "Initiator"
-  },
-  {
-    "name": "Harbor",
-    "role": "Controller"
-  },
-  {
-    "name": "Hush",
-    "role": "Duelist"
-  },
-  {
-    "name": "Iso",
-    "role": "Duelist"
-  },
-  {
-    "name": "Jett",
-    "role": "Duelist"
-  },
-  {
-    "name": "KAY/O",
-    "role": "Initiator"
-  },
-  {
-    "name": "Killjoy",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Miks",
-    "role": "Controller"
-  },
-  {
-    "name": "Neon",
-    "role": "Duelist"
-  },
-  {
-    "name": "Omen",
-    "role": "Controller"
-  },
-  {
-    "name": "Phoenix",
-    "role": "Duelist"
-  },
-  {
-    "name": "Raze",
-    "role": "Duelist"
-  },
-  {
-    "name": "Reyna",
-    "role": "Duelist"
-  },
-  {
-    "name": "Sage",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Skye",
-    "role": "Initiator"
-  },
-  {
-    "name": "Sova",
-    "role": "Initiator"
-  },
-  {
-    "name": "Tejo",
-    "role": "Initiator"
-  },
-  {
-    "name": "Veto",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Viper",
-    "role": "Controller"
-  },
-  {
-    "name": "Vyse",
-    "role": "Sentinel"
-  },
-  {
-    "name": "Waylay",
-    "role": "Duelist"
-  },
-  {
-    "name": "Yoru",
-    "role": "Duelist"
-  }
-]
+{
+  "agents": [
+    { "id": 1, "name": "Astra", "role": "Controller" },
+    { "id": 2, "name": "Breach", "role": "Initiator" },
+    { "id": 3, "name": "Brimstone", "role": "Controller" },
+    { "id": 4, "name": "Chamber", "role": "Sentinel" },
+    { "id": 5, "name": "Clove", "role": "Controller" },
+    { "id": 6, "name": "Cypher", "role": "Sentinel" },
+    { "id": 7, "name": "Deadlock", "role": "Sentinel" },
+    { "id": 8, "name": "Fade", "role": "Initiator" },
+    { "id": 9, "name": "Gekko", "role": "Initiator" },
+    { "id": 10, "name": "Harbor", "role": "Controller" },
+    { "id": 11, "name": "Hush", "role": "Duelist" },
+    { "id": 12, "name": "Iso", "role": "Duelist" },
+    { "id": 13, "name": "Jett", "role": "Duelist" },
+    { "id": 14, "name": "KAY/O", "role": "Initiator" },
+    { "id": 15, "name": "Killjoy", "role": "Sentinel" },
+    { "id": 16, "name": "Miks", "role": "Controller" },
+    { "id": 17, "name": "Neon", "role": "Duelist" },
+    { "id": 18, "name": "Omen", "role": "Controller" },
+    { "id": 19, "name": "Phoenix", "role": "Duelist" },
+    { "id": 20, "name": "Raze", "role": "Duelist" },
+    { "id": 21, "name": "Reyna", "role": "Duelist" },
+    { "id": 22, "name": "Sage", "role": "Sentinel" },
+    { "id": 23, "name": "Skye", "role": "Initiator" },
+    { "id": 24, "name": "Sova", "role": "Initiator" },
+    { "id": 25, "name": "Tejo", "role": "Initiator" },
+    { "id": 26, "name": "Veto", "role": "Sentinel" },
+    { "id": 27, "name": "Viper", "role": "Controller" },
+    { "id": 28, "name": "Vyse", "role": "Sentinel" },
+    { "id": 29, "name": "Waylay", "role": "Duelist" },
+    { "id": 30, "name": "Yoru", "role": "Duelist" }
+  ]
+}
